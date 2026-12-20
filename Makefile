@@ -2,7 +2,7 @@
 .PHONY: build dev publish test test-compatibility test-example _serve
 
 # renovate: datasource=docker depName=ghcr.io/gohugoio/hugo versioning=docker
-HUGO_IMAGE ?= ghcr.io/gohugoio/hugo:v0.172.3
+HUGO_IMAGE ?= ghcr.io/gohugoio/hugo:v0.172.4
 HUGO_PORT ?= 1313
 CONTAINER_RUNTIME ?= docker
 HUGO_TEST_ARTIFACTS ?= $(CURDIR)/artifacts/hugo-compatibility
